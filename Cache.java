@@ -15,3 +15,7 @@ public class Cache<T> {
         }
     }
 
+    public boolean remote(T item) {
+        return items.remove(item);
+    }
+
